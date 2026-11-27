@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night">#000000</color>
+    <color name="surface">#0A0A0A</color>
+    <color name="surface_alt">#141414</color>
+    <color name="electric">#82F7BE</color>
+    <color name="electric_dark">#1F9B6A</color>
+    <color name="text_main">#F1F6FF</color>
+    <color name="text_muted">#A5B2C8</color>
+</resources>
